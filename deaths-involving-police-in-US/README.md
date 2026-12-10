@@ -18,6 +18,8 @@ Exploratory analysis of 10,430 fatal police shooting records from The Washington
 - Native American (0.634) and Black (0.613) groups had the highest average annual rates per 100,000.
 - Income and education correlated negatively with state rates and poverty positively, but the regression (R² = 0.178) found no significant predictors.
 
+  View Project Research: https://github.com/zionchn/data-science-projects/blob/main/deaths-involving-police-in-US/Fatal_Police_Shootings_Project_Report.docx
+
 ## Data Sources
 
 - [Washington Post Fatal Force](https://github.com/washingtonpost/data-police-shootings)
