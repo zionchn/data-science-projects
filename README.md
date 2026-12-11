@@ -20,3 +20,16 @@
 4. `How many students there are per teacher in local schools, etc.`
 
 <a href="https://github.com/zionchn/data-science-projects/tree/main/predict-house-prices">Repo link here</a>
+
+### 2. Deaths Involving Police in the US
+<p>This project aims to analyse fatal police shooting records in the United States between 2015 and 2024 and identify patterns relating to time, geography, demographics and socioeconomic conditions.</p>
+
+1. `Examine yearly counts and population-weighted rates.`
+2. `Compare raw incident counts and population-adjusted rates across states.`
+3. `Explore the age and racial distributions in the incident records.`
+4. `Compare state rates in 2015 and 2024.`
+4. `Examine correlations between state rates and selected socioeconomic indicators.`
+6. `Use regression and diagnostic checks to assess the strength and limitations of the socioeconomic model.`
+
+
+<a href="https://github.com/zionchn/data-science-projects/tree/main/deaths-involving-police-in-US">Repo link here</a>
